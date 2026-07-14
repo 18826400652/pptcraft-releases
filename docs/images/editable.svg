@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="430" viewBox="0 0 1280 430" font-family="'Segoe UI','Microsoft YaHei',sans-serif">
+  <rect width="1280" height="430" fill="#FAF9F6"/>
+  <text x="80" y="56" font-size="30" font-weight="800" fill="#1C1A17">导出的是形状，不是图片</text>
+  <text x="80" y="86" font-size="18" fill="#8B8780">每一页都是原生 PowerPoint 对象——文字能改、图表能调、色块能挪，打开就能接着做。</text>
+
+  <!-- rendered slide -->
+  <g transform="translate(80,120)">
+    <rect width="470" height="264" rx="10" fill="#fff" stroke="#E5E2DB" stroke-width="2"/>
+    <rect width="10" height="264" rx="5" fill="#FF6321"/>
+    <text x="40" y="58" font-size="30" font-weight="800" fill="#1C1A17">2026 增长复盘</text>
+    <line x1="40" y1="74" x2="430" y2="74" stroke="#1C1A17" stroke-width="2"/>
+    <!-- bar chart -->
+    <g>
+      <rect x="40" y="180" width="34" height="40" fill="#c9c4ba"/>
+      <rect x="88" y="150" width="34" height="70" fill="#c9c4ba"/>
+      <rect x="136" y="120" width="34" height="100" fill="#863bff"/>
+      <rect x="184" y="100" width="34" height="120" fill="#863bff"/>
+      <line x1="40" y1="220" x2="230" y2="220" stroke="#1C1A17"/>
+    </g>
+    <!-- text block -->
+    <text x="270" y="132" font-size="15" font-weight="700" fill="#1C1A17">关键结论</text>
+    <rect x="270" y="146" width="160" height="7" rx="3.5" fill="#e2ddd4"/>
+    <rect x="270" y="162" width="140" height="7" rx="3.5" fill="#e2ddd4"/>
+    <rect x="270" y="178" width="150" height="7" rx="3.5" fill="#e2ddd4"/>
+    <text x="235" y="252" text-anchor="middle" font-size="12" fill="#8B8780">渲染效果</text>
+  </g>
+
+  <!-- arrow -->
+  <g transform="translate(566,252)">
+    <path d="M0 0 h60" stroke="#863bff" stroke-width="3"/>
+    <path d="M60 0 l-10 -7 v14 z" fill="#863bff"/>
+    <text x="30" y="-14" text-anchor="middle" font-size="13" fill="#863bff" font-weight="700">拆解为对象</text>
+  </g>
+
+  <!-- exploded native objects -->
+  <g transform="translate(650,120)" font-size="14">
+    <!-- title object -->
+    <g transform="translate(0,0)">
+      <rect width="270" height="52" rx="6" fill="#f0e9ff" stroke="#863bff" stroke-width="1.5" stroke-dasharray="5 3"/>
+      <g fill="#863bff"><rect x="-4" y="-4" width="8" height="8"/><rect x="266" y="-4" width="8" height="8"/><rect x="-4" y="48" width="8" height="8"/><rect x="266" y="48" width="8" height="8"/></g>
+      <text x="16" y="32" font-size="16" font-weight="700" fill="#1C1A17">标题文本框</text>
+      <text x="256" y="32" text-anchor="end" font-size="12" fill="#7314ff">可编辑文字</text>
+    </g>
+    <!-- chart object -->
+    <g transform="translate(0,72)">
+      <rect width="270" height="52" rx="6" fill="#e7f6ff" stroke="#1c86d6" stroke-width="1.5" stroke-dasharray="5 3"/>
+      <path d="M18 40 v-18 M34 40 v-26 M50 40 v-14 M66 40 v-22" stroke="#1c86d6" stroke-width="4"/>
+      <text x="90" y="30" font-size="16" font-weight="700" fill="#1C1A17">数据图表</text>
+      <text x="256" y="32" text-anchor="end" font-size="12" fill="#1c86d6">可改数值</text>
+    </g>
+    <!-- shape object -->
+    <g transform="translate(0,144)">
+      <rect width="270" height="52" rx="6" fill="#fff0e8" stroke="#FF6321" stroke-width="1.5" stroke-dasharray="5 3"/>
+      <rect x="16" y="16" width="22" height="22" fill="#FF6321"/>
+      <text x="54" y="30" font-size="16" font-weight="700" fill="#1C1A17">色块 / 装饰形状</text>
+      <text x="256" y="32" text-anchor="end" font-size="12" fill="#d94e12">可挪可改色</text>
+    </g>
+    <!-- bullets object -->
+    <g transform="translate(0,216)">
+      <rect width="270" height="52" rx="6" fill="#eef0ea" stroke="#5a6b4f" stroke-width="1.5" stroke-dasharray="5 3"/>
+      <circle cx="24" cy="20" r="3" fill="#5a6b4f"/><circle cx="24" cy="32" r="3" fill="#5a6b4f"/>
+      <rect x="36" y="17" width="120" height="6" rx="3" fill="#c3ccb9"/>
+      <rect x="36" y="29" width="96" height="6" rx="3" fill="#c3ccb9"/>
+      <text x="256" y="30" text-anchor="end" font-size="12" fill="#5a6b4f">项目符号</text>
+    </g>
+  </g>
+</svg>
